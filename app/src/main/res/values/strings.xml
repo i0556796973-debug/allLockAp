@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">נעילה בשיחה</string>
+    <string name="accessibility_service_description">שירות זה נדרש כדי לאפשר לאפליקציה לנעול את מסך הטלפון באופן אוטומטי בזמן שיחות, ובלחיצת כפתור.</string>
+</resources>
